@@ -5,9 +5,11 @@
     <bool name="config_device_wfc_ims_available">true</bool>
     <bool name="config_unplugTurnsOnScreen">true</bool>
     <bool name="config_hotswapCapable">true</bool>
+    <bool name="config_actionMenuItemAllCaps">false</bool>
     <bool name="config_stkNoAlphaUsrCnf">false</bool>
     <string name="config_rawContactsLocalAccountName" translatable="false">local</string>
     <string name="config_rawContactsLocalAccountType" translatable="false">com.android.local</string>
+    <string name="config_icon_mask" translatable="false">M74.9997089,0 C54.6632376,0.170800781 32.6570264,3.71865234 18.5721079,19.7569336 C5.46399457,34.6825195 3.10743401,55.865918 3,75 C3.10743401,94.134668 5.46399457,115.318066 18.5721079,130.243652 C32.6570264,146.281934 54.6632376,149.829785 74.9997089,150 C95.3364713,149.829785 117.342682,146.281934 131.427601,130.243652 C144.535714,115.318066 146.892275,94.134668 147,75 C146.892275,55.865918 144.535714,34.6825195 131.427601,19.7569336 C117.342682,3.71865234 95.3364713,0.170800781 74.9997089,0 Z</string>
     <item name="config_screenBrightnessSettingMinimumFloat" format="float" type="dimen">0.016</item>
     <item name="config_screenBrightnessSettingMaximumFloat" format="float" type="dimen">1.0</item>
     <item name="config_screenBrightnessSettingDefaultFloat" format="float" type="dimen">0.75</item>
