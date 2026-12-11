@@ -23,6 +23,8 @@ PRODUCT_PACKAGES += \
     FontUrbanistOverlay \
     HydrogenCLOFrameworksOverlay \
     HydrogenCLOSystemUIOverlay \
+    HydrogenCLOWifiOverlay \
+    HydrogenCLOBluetoothOverlay \
     ParanoidLauncherOverlay \
     PixelThemesStub
 
