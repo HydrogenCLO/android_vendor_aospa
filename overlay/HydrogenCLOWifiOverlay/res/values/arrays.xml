@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <integer-array name="config_wifiRssiLevelThresholds">
+        <item>-93</item>
+        <item>-82</item>
+        <item>-76</item>
+        <item>-67</item>
+    </integer-array>
+    <integer-array name="config_wifiDisconnectedScanIntervalScheduleSec">
+        <item>15</item>
+        <item>15</item>
+        <item>15</item>
+        <item>15</item>
+        <item>15</item>
+        <item>15</item>
+        <item>15</item>
+        <item>15</item>
+        <item>30</item>
+        <item>60</item>
+        <item>120</item>
+    </integer-array>
+    <string-array name="config_wifiForegroundScanThrottleExceptionList">
+        <item>com.google.android.apps.maps</item>
+        <item>com.google.android.gms</item>
+    </string-array>
+    <string-array name="config_wifiBackgroundScanThrottleExceptionList">
+        <item>com.google.android.apps.maps</item>
+        <item>com.google.android.gms</item>
+    </string-array>
+</resources>

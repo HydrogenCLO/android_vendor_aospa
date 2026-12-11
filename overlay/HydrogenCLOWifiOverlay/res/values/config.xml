@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <bool name="config_wifiMultiStaMultiInternetConcurrencyEnabled">true</bool>
+    <bool name="config_wifiNetworkSelectionSetTargetBssid">true</bool>
+    <bool name="config_wifiUpdateCountryCodeFromScanResultGeneric">true</bool>
+    <bool name="config_wifi_connected_mac_randomization_supported">true</bool>
+    <bool name="config_wifi_p2p_mac_randomization_supported">true</bool>
+    <integer name="config_wifiDelayDisconnectOnImsLostMs">2000</integer>
+    <integer name="config_wifiDisableReasonByWrongPasswordDurationMs">600000</integer>
+    <integer name="config_wifiFrameworkLastSelectionMinutes">0</integer>
+    <integer name="config_wifiPollRssiIntervalMilliseconds">2000</integer>
+</resources>
