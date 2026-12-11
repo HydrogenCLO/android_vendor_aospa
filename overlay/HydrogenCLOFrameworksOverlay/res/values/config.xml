@@ -5,6 +5,9 @@
     <bool name="config_device_wfc_ims_available">true</bool>
     <bool name="config_unplugTurnsOnScreen">true</bool>
     <bool name="config_hotswapCapable">true</bool>
+    <bool name="config_stkNoAlphaUsrCnf">false</bool>
+    <string name="config_rawContactsLocalAccountName" translatable="false">local</string>
+    <string name="config_rawContactsLocalAccountType" translatable="false">com.android.local</string>
     <item name="config_screenBrightnessSettingMinimumFloat" format="float" type="dimen">0.016</item>
     <item name="config_screenBrightnessSettingMaximumFloat" format="float" type="dimen">1.0</item>
     <item name="config_screenBrightnessSettingDefaultFloat" format="float" type="dimen">0.75</item>
