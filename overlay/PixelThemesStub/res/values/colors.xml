@@ -77,4 +77,9 @@
     <color name="color_secondary_fruits3">#B1EBFF</color>
     <color name="color_secondary_fruits4">#EBDCFF</color>
     <color name="color_secondary_fruits5">#FFD8EB</color>
+
+    <color name="color_primary_hydrogenclo">#2AD181</color>
+    <color name="color_secondary_hydrogenclo">#2AD181</color>
+    <color name="color_primary_hydrogenclo_vibrant">#2AD181</color>
+    <color name="color_secondary_hydrogenclo_vibrant">#2AD181</color>
 </resources>
