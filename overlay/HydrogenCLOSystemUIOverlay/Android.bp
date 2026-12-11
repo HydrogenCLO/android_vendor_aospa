@@ -1,0 +1,4 @@
+runtime_resource_overlay {
+    name: "HydrogenCLOSystemUIOverlay",
+    product_specific: true,
+}

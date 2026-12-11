@@ -21,6 +21,8 @@ PRODUCT_PACKAGES += \
     FontOnePlusSansOverlay  \
     FontOppoSansOverlay \
     FontUrbanistOverlay \
+    HydrogenCLOFrameworksOverlay \
+    HydrogenCLOSystemUIOverlay \
     ParanoidLauncherOverlay \
     PixelThemesStub
 
