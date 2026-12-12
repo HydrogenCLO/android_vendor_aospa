@@ -12,6 +12,7 @@ PRODUCT_MAKEFILES += \
     $(LOCAL_DIR)/davinci/aospa_davinci.mk \
     $(LOCAL_DIR)/dubai/aospa_dubai.mk \
     $(LOCAL_DIR)/fuxi/aospa_fuxi.mk \
+    $(LOCAL_DIR)/hiphi/aospa_hiphi.mk \
     $(LOCAL_DIR)/ishtar/aospa_ishtar.mk \
     $(LOCAL_DIR)/lahaina/aospa_lahaina.mk \
     $(LOCAL_DIR)/lito/aospa_lito.mk \
@@ -46,6 +47,7 @@ COMMON_LUNCH_CHOICES += \
     aospa_davinci-userdebug \
     aospa_dubai-userdebug \
     aospa_fuxi-userdebug \
+    aospa_hiphi-userdebug \
     aospa_ishtar-userdebug \
     aospa_lahaina-userdebug \
     aospa_lito-userdebug \
