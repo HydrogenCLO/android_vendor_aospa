@@ -15,7 +15,7 @@
 # This is the global AOSPA version flavor that determines the focal point
 # behind our releases. This is bundled alongside $(AOSPA_MINOR_VERSION)
 # and only changes per major Android releases.
-AOSPA_MAJOR_VERSION := calcite
+AOSPA_MAJOR_VERSION := celadon
 
 # The version code is the upgradable portion during the cycle of
 # every major Android release. Each version code upgrade indicates
@@ -40,7 +40,7 @@ ifdef AOSPA_BUILDTYPE
       AOSPA_BUILD_VARIANT := stable
   endif
 else
-  AOSPA_BUILD_VARIANT := unofficial
+  AOSPA_BUILD_VARIANT :=
 endif
 
 # Build Date
@@ -51,11 +51,15 @@ AOSPA_VERSION := $(AOSPA_MAJOR_VERSION)-
 AOSPA_DISPLAY_VERSION := $(shell V1=$(AOSPA_MAJOR_VERSION); echo -n $${V1^})
 
 ifeq ($(filter stable,$(AOSPA_BUILD_VARIANT)),)
-    AOSPA_VERSION += $(AOSPA_BUILD_VARIANT)-
-    AOSPA_DISPLAY_VERSION += $(shell V1=$(AOSPA_BUILD_VARIANT); echo -n $${V1^})
+    ifneq ($(AOSPA_BUILD_VARIANT),)
+        AOSPA_VERSION += $(AOSPA_BUILD_VARIANT)-
+        AOSPA_DISPLAY_VERSION += $(shell V1=$(AOSPA_BUILD_VARIANT); echo -n $${V1^})
+    endif
 else
-    AOSPA_VERSION += $(AOSPA_MINOR_VERSION)-
-    AOSPA_DISPLAY_VERSION += $(AOSPA_MINOR_VERSION)
+    ifneq ($(AOSPA_MINOR_VERSION),)
+        AOSPA_VERSION += $(AOSPA_MINOR_VERSION)-
+        AOSPA_DISPLAY_VERSION += $(AOSPA_MINOR_VERSION)
+    endif
 endif
 
 # Add BUILD_DATE for zip naming
