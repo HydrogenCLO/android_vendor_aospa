@@ -1,7 +1,6 @@
-java_import {
+dex_import {
     name: "oplus-framework",
     jars: ["oplus-framework.jar"],
-    installable: true,
 }
 
 android_app_import {
