@@ -21,10 +21,10 @@ PRODUCT_PACKAGES += \
     FontOnePlusSansOverlay  \
     FontOppoSansOverlay \
     FontUrbanistOverlay \
-    HydrogenCLOFrameworksOverlay \
-    HydrogenCLOSystemUIOverlay \
-    HydrogenCLOWifiOverlay \
-    HydrogenCLOBluetoothOverlay \
+    OpenCOSFrameworksOverlay \
+    OpenCOSSystemUIOverlay \
+    OpenCOSWifiOverlay \
+    OpenCOSBluetoothOverlay \
     ParanoidLauncherOverlay \
     PixelThemesStub
 

@@ -1,4 +1,4 @@
 runtime_resource_overlay {
-    name: "HydrogenCLOFrameworksOverlay",
+    name: "OpenCOSWifiOverlay",
     product_specific: true,
 }

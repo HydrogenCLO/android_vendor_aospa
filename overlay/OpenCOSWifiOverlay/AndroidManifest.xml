@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
-    package="com.android.wifi.resources.hydrogenclo.overlay">
+    package="com.android.wifi.resources.opencos.overlay">
 
     <application android:hasCode="false"/>
 

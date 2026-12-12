@@ -1,4 +1,4 @@
 runtime_resource_overlay {
-    name: "HydrogenCLOWifiOverlay",
+    name: "OpenCOSBluetoothOverlay",
     product_specific: true,
 }
