@@ -21,3 +21,7 @@ allow system_server zygote_tmpfs:file rw_file_perms;
 
 # PIH
 add_service(system_server, pih_manager_service);
+
+# OplusLauncher shims
+allow system_server OPLUSExService_service:service_manager { add find };
+allow system_server oplus_vrr_service:service_manager { add find };

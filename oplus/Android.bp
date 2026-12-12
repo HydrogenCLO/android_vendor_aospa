@@ -1,0 +1,22 @@
+java_import {
+    name: "oplus-framework",
+    jars: ["oplus-framework.jar"],
+    installable: true,
+}
+
+android_app_import {
+    name: "OplusLauncher",
+    apk: "OplusLauncher.apk",
+    certificate: "platform",
+    privileged: true,
+    system_ext_specific: true,
+    required: ["privapp-permissions-oplus-launcher"],
+}
+
+prebuilt_etc {
+    name: "privapp-permissions-oplus-launcher",
+    src: "privapp-permissions-oplus-launcher.xml",
+    filename_from_src: true,
+    sub_dir: "permissions",
+    system_ext_specific: true,
+}

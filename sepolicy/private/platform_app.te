@@ -5,3 +5,7 @@ hal_client_domain(platform_app, hal_aospa_powershare)
 
 # Allow LineageHealth HAL service to be found
 hal_client_domain(platform_app, hal_lineage_health)
+
+# OplusLauncher shims
+allow platform_app OPLUSExService_service:service_manager find;
+allow platform_app oplus_vrr_service:service_manager find;

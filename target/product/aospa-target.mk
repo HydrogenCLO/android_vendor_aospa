@@ -246,6 +246,13 @@ PRODUCT_BOOT_JARS += \
     telephony-ext
 endif
 
+ifeq ($(TARGET_OPLUS_LAUNCHER),true)
+PRODUCT_BOOT_JARS += oplus-framework
+PRODUCT_PACKAGES += oplus-framework OplusLauncher
+PRODUCT_SYSTEM_PROPERTIES += ro.config.oplus_launcher=true
+PRODUCT_PACKAGE_OVERLAYS += vendor/aospa/oplus/overlay
+endif
+
 # TextClassifier
 PRODUCT_PACKAGES += \
     libtextclassifier_annotator_en_model \

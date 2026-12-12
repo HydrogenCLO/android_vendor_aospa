@@ -1,0 +1,3 @@
+# OplusLauncher shims
+allow priv_app OPLUSExService_service:service_manager find;
+allow priv_app oplus_vrr_service:service_manager find;

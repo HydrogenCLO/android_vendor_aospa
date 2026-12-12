@@ -9,3 +9,7 @@ type lineage_health_interface_service, system_api_service, system_server_service
 
 # PIH
 type pih_manager_service, app_api_service, system_api_service, system_server_service, service_manager_type;
+
+# OplusLauncher shims
+type OPLUSExService_service, system_server_service, service_manager_type;
+type oplus_vrr_service, system_server_service, service_manager_type;

@@ -12,3 +12,7 @@ lineagehealth                               u:object_r:lineage_health_interface_
 
 # PIH
 pih_manager                                 u:object_r:pih_manager_service:s0
+
+# OplusLauncher shims
+OPLUSExService                             u:object_r:OPLUSExService_service:s0
+oplus_vrr_service                          u:object_r:oplus_vrr_service:s0
