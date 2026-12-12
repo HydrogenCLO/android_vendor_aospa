@@ -4,7 +4,9 @@
 #
 
 # Bootanimation
-ifeq ($(TARGET_BOOT_ANIMATION_RES),720)
+ifneq ($(TARGET_BOOT_ANIMATION_ZIP),)
+    PRODUCT_COPY_FILES += $(TARGET_BOOT_ANIMATION_ZIP):$(TARGET_COPY_OUT_PRODUCT)/media/bootanimation.zip
+else ifeq ($(TARGET_BOOT_ANIMATION_RES),720)
      PRODUCT_COPY_FILES += vendor/aospa/bootanimation/720/bootanimation.zip:$(TARGET_COPY_OUT_PRODUCT)/media/bootanimation.zip
 else ifeq ($(TARGET_BOOT_ANIMATION_RES),1080)
      PRODUCT_COPY_FILES += vendor/aospa/bootanimation/1080/bootanimation.zip:$(TARGET_COPY_OUT_PRODUCT)/media/bootanimation.zip
