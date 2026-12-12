@@ -10,6 +10,11 @@ android_app_import {
     privileged: true,
     system_ext_specific: true,
     required: ["privapp-permissions-oplus-launcher"],
+    optional_uses_libs: [
+        "com.android.extensions.appfunctions",
+        "androidx.window.extensions",
+        "androidx.window.sidecar",
+    ],
 }
 
 prebuilt_etc {
